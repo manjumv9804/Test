@@ -4,3 +4,5 @@ dist/
 .logs/
 .sys/
 .claude/
+*.local
+.vscode/
