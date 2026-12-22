@@ -7,12 +7,12 @@
     @apply scroll-smooth;
   }
   body {
-    @apply bg-gradient-to-br from-slate-50 via-purple-50 to-slate-100 text-slate-800 antialiased min-h-screen;
+    @apply bg-blue-to-br from-slate-50 via-purple-50 to-slate-100 text-slate-800 antialiased min-h-screen;
   }
 }
 
 @layer utilities {
   .icon-gradient-purple {
-    @apply bg-blue-to-r from-purple-600 to-fuchsia-600 bg-clip-text text-transparent;
+    @apply bg-gradient-to-r from-purple-600 to-fuchsia-600 bg-clip-text text-transparent;
   }
 }
