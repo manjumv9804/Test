@@ -15,6 +15,8 @@ function getEnvDefines() {
   return defines
 }
 
+// Test
+
 export default defineConfig(({ command }) => {
   // Web app builds MUST use relative paths for deployment flexibility
   // Dev server can use VITE_BASE_PATH for proxy routing
