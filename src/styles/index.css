@@ -12,7 +12,7 @@
 }
 
 @layer utilities {
-  .icon-gradient-purple {
+  .icon-gradient-blue {
     @apply bg-gradient-to-r from-blue-600 to-fuchsia-600 bg-clip-text text-transparent;
   }
 }
